@@ -7,9 +7,10 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class Controller {
 
-    @GetMapping("/Kavin")
+   // @GetMapping("/Kavin")
     int number(){
         return 5+1;
 
     }
+
 }
